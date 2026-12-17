@@ -2,9 +2,9 @@ Systems engineer focused on **Embedded Linux, device security, and verifiable me
 
 Background in aeronautical engineering, biomedical engineering (UPNA), neural signal research (CIMA), and data/systems engineering. Based in Spain (EU).
 
-## Current focus & 6-month build track (2027)
+## Current focus
 
-Working toward end-to-end ownership of connected physical devices — from sensor stream to hardened Linux edge deployment and automated verification:
+Working toward end-to-end ownership of connected physical devices
 
 - **Embedded Linux & edge systems:** minimal Buildroot ARM64 images (QEMU), cross-compiled C++17 services, `systemd` sandboxing, and resource-bounded real-time processing.
 - **Device security & lifecycle:** cryptographic update verification (Ed25519) with rollback, binary/OS hardening, SBOM generation, and vulnerability triage aligned with EU CRA and IEC 62443 / IEC 62304 practices.
